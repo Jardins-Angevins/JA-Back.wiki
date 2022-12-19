@@ -97,7 +97,7 @@ Ce service backend met à disposition des routes, vous trouverez ci dessous une 
 					<li> stats.water : int </li>
 					<li> stats.light : int </li>
 					<li> stats.toxicity : int </li>
-					<li> refImage : string <i>Base64 image</i> </li>
+					<li> refImage : string <i>256*256 Base64 image</i> </li>
 					<li> desc : string </li>
 				</ul>
 			</td>
@@ -128,7 +128,7 @@ Ce service backend met à disposition des routes, vous trouverez ci dessous une 
 			<td rowspan="3"> 
 				Parsed as json in the request body : 
 				<ul>
-					<li> <b>*</b> image64 : string <i>Base64 image</i> </li>
+					<li> <b>*</b> image64 : string <i>256*256 Base64 image</i> </li>
 				</ul>
 			</td>
 			<td > 200 : Ok </td>

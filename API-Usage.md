@@ -1,6 +1,9 @@
 Ce service backend met à disposition des routes, vous trouverez ci dessous une description pour chacune d'entre elles, mais avant cela des détails généraux :
+
+## General informations
  - L'API répondra toujours au format JSON, sauf dans le cas d'un code de réponse 500 au quel cas le format de réponse ne pourras être garanti
 
+## Endpoints list and details
 <table>
 	<thead>
 		<tr>

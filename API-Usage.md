@@ -74,7 +74,7 @@ Ce service backend met à disposition des routes, vous trouverez ci dessous une 
 			<td> ∅ </td>
 		</tr>
 		<tr>
-			<td> 416 : Too wide area </td>
+			<td> 416 : Too wide area `dlat*dlong > 6` </td>
 			<td> ∅ </td>
 		</tr>
 		<!-- - -->

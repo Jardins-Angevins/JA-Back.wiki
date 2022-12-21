@@ -1,7 +1,7 @@
 ## Liste de comandes utiles
 
 ### Build projet
-> ```back
+> ```bash
 > cp default-config.toml config.toml # à modifier après
 > cd scrapping && python3 image_tela_botanica.py && cd ..
 > docker-compose build
@@ -9,7 +9,7 @@
 
 
 ### Lancement projet
-> ```back
+> ```bash
 > docker-compose up -d database
 > state=1
 > while [[ "$state" != 0 ]]
@@ -28,7 +28,7 @@
 
 ### Lancement tests
 > _On supposera que le projet est déjà lancer et que la base de données est vide_
-> ```back
+> ```bash
 > docker-compose exec web python3 faker.py
 > docker-compose exec web python3 -m unittest $(find tests -name Test*.py)
 > ```

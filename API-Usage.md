@@ -119,20 +119,20 @@ Ce service backend met à disposition des routes, vous trouverez ci dessous une 
 		</tr>
 		<!-- - -->
 		<tr>
-			<td rowspan="3"> /species/list </td>
-			<td rowspan="3"> GET </td>
-			<td rowspan="3"> List the current species listed in the database </td>
-			<td rowspan="3"> 
+			<td rowspan="4"> /species/list </td>
+			<td rowspan="4"> GET </td>
+			<td rowspan="4"> List the current species listed in the database </td>
+			<td rowspan="4"> 
 				<ul>
 					<li> page : float <i>default : 0</i> </li>
 				</ul>
 			</td>
-			<td rowspan="3"> ∅ </td>
+			<td rowspan="4"> ∅ </td>
 			<td > 200 : Ok </td>
 			<td> 
 				Single object with :
 				<ul>
-					<li> species : Array of :
+					<li> species : Array <i> max length 25 </i> of :
 					<ul>
 						<li> nominalNumber : int </li>
 						<li> name : string </li>
@@ -143,6 +143,10 @@ Ce service backend met à disposition des routes, vous trouverez ci dessous une 
 		</tr>
 		<tr>
 			<td> 400 : Invalid request </td>
+			<td> ∅ </td>
+		</tr>
+		<tr>
+			<td> 404 : No more pages </td>
 			<td> ∅ </td>
 		</tr>
 		<tr>

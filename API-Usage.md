@@ -82,7 +82,7 @@ Ce service backend met à disposition des routes, vous trouverez ci dessous une 
 		</tr>
 		<!-- - -->
 		<tr>
-			<td rowspan="4"> /species </td>
+			<td rowspan="4"> /species/wiki </td>
 			<td rowspan="4"> GET </td>
 			<td rowspan="4"> Returns information about the given species id  </td>
 			<td rowspan="4"> 
@@ -115,6 +115,38 @@ Ce service backend met à disposition des routes, vous trouverez ci dessous une 
 		</tr>
 		<tr>
 			<td> 404 : No matching species </td>
+			<td> ∅ </td>
+		</tr>
+		<!-- - -->
+		<tr>
+			<td rowspan="3"> /species/list </td>
+			<td rowspan="3"> GET </td>
+			<td rowspan="3"> List the current species listed in the database </td>
+			<td rowspan="3"> 
+				<ul>
+					<li> page : float <i>default : 0</i> </li>
+				</ul>
+			</td>
+			<td rowspan="3"> ∅ </td>
+			<td > 200 : Ok </td>
+			<td> 
+				Single object with :
+				<ul>
+					<li> species : Array of :
+					<ul>
+						<li> nominalNumber : int </li>
+						<li> name : string </li>
+						<li> image : string <i>256*256 Base64 image</i> </li>
+					</ul>
+				</li>
+			</td>
+		</tr>
+		<tr>
+			<td> 400 : Invalid request </td>
+			<td> ∅ </td>
+		</tr>
+		<tr>
+			<td> 500 : Internal server error </td>
 			<td> ∅ </td>
 		</tr>
 		<!-- - -->

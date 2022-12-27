@@ -170,7 +170,7 @@ Ce service backend met à disposition des routes, vous trouverez ci dessous une 
 					<li> <b>*</b> image64 : string <i>256*256 Base64 image</i> </li>
 				</ul>
 			</td>
-			<td > 200 : Ok </td>
+			<td > 201 : Ok </td>
 			<td> 
 				Single object with :
 				<ul>

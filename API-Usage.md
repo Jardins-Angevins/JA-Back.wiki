@@ -2,6 +2,7 @@ Ce service backend met à disposition des routes, vous trouverez ci dessous une 
 
 ## General informations
  - L'API répondra toujours au format JSON, sauf dans le cas d'un code de réponse 500 au quel cas le format de réponse ne pourras être garanti
+ - Les images en base64 sont des images en base 64 , png , RGB sans alpha , utf-8 en 256*256 mais à l'envoi une tolérance de 5 pixel de largeur et hauteur sont géré de plus si un canal alpha est envoyé il sera correctement ignoré.
 
 ## Endpoints list and details
 <table>

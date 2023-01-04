@@ -1,6 +1,6 @@
-## Liste de comandes utiles
+## Liste de commandes utiles
 
-### Build projet
+### Installation projet
 > ```bash
 > cp default-config.toml config.toml # à modifier après
 > cd scrapping && python3 image_tela_botanica.py && cd ..
